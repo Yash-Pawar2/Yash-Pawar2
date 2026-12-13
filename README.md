@@ -102,7 +102,7 @@ I love transforming raw datasets into clear stories and actionable conclusions, 
 
 <p align="center">
   <b>Recent Activity</b><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-Pawar2&theme=tokyo-night&hide_border=true&area=true" width="90%" />
+  <img src="https://gitshine.com/graph?username=yash-pawar2&theme=tokyo-night&hide_border=true&area=true" width="90%" />
 </p>
 
 ---
