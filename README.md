@@ -107,7 +107,7 @@ I love transforming raw datasets into clear stories and actionable conclusions, 
 
 ---
 
-### 🏆 Certifications
+### 🪪 Certifications
 - **Deloitte Data Analytics Job Simulation** — Forage *(Oct 2025)*
   - Created Tableau dashboards and performed Excel-based business analysis to deliver actionable client insights.
 - **Tata Data Visualisation Job Simulation** — Forage *(Nov 2025)*
@@ -121,7 +121,7 @@ I love transforming raw datasets into clear stories and actionable conclusions, 
 
 ---
 
-### 🏛️ Experience  
+### 🏆 Achievements 
 **Mathematics Head — Numerates Club**
  Mathematics and Technology Dept., MIT World Peace University — *(Mar 2026 – Present)*
  
