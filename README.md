@@ -28,6 +28,7 @@ I love transforming raw datasets into clear stories and actionable conclusions, 
 | 🛍️ **[Retail Transaction Dashboard](https://github.com/Yash-Pawar2/Retail-Transaction-Dashboard)** | Designed an interactive Power BI dashboard to analyze customer purchasing behavior, seasonal sales trends, and revenue performance across **1.3M** transaction records. | Power BI, Excel |
 | 🏠 **[India Rental Market Analysis & Price Prediction](https://github.com/Yash-Pawar2/India_Rental_Market_Analysis_-_Price_Prediction)** | Developed a Linear Regression model to predict monthly rent, achieving **R²: 0.86** while identifying key market trends and financial relationships. | Python, Pandas, Scikit-learn, Matplotlib, Seaborn |
 | 🐚 **[Abalone Age Prediction & Analysis](https://github.com/Yash-Pawar2/Abalone_Age_Prediction)** | Built regression models to estimate abalone age from biological measurements, with **Random Forest** achieving the best predictive performance. | Python, Pandas, Scikit-learn, Matplotlib |
+| 📦 **[Product Supply & Order Management System](https://github.com/Yash-Pawar2/product-supply-order-management-sql)** | Designed a normalized MySQL database to manage suppliers, products, customers, and orders, using **triggers and a stored procedure** to automate stock updates and safe order placement. | MySQL, SQL, MySQL Workbench |
 
 ---
 
